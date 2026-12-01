@@ -34148,7 +34148,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-27",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 690.4600219726562,
+    "settled_seller_pnl": 1720.0,
+    "settled_buyer_pnl": -1770.0,
+    "settled_at": "2026-11-30"
   },
   {
     "symbol": "ANT",
@@ -34205,7 +34210,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-27",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 152.5500030517578,
+    "settled_seller_pnl": 390.0,
+    "settled_buyer_pnl": -395.0,
+    "settled_at": "2026-11-30"
   },
   {
     "symbol": "NOK",
@@ -34281,7 +34291,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-27",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 258.739990234375,
+    "settled_seller_pnl": 330.0,
+    "settled_buyer_pnl": -345.0,
+    "settled_at": "2026-11-30"
   },
   {
     "symbol": "SNDK",
@@ -34528,7 +34543,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-27",
     "expiry_type": "weekly",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 690.4600219726562,
+    "settled_seller_pnl": 1750.0,
+    "settled_buyer_pnl": -1770.0,
+    "settled_at": "2026-11-30"
   },
   {
     "symbol": "USAR",
@@ -34813,7 +34833,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-27",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 690.4600219726562,
+    "settled_seller_pnl": 2070.0,
+    "settled_buyer_pnl": -2100.0,
+    "settled_at": "2026-11-30"
   },
   {
     "symbol": "BE",
