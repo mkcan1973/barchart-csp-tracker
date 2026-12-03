@@ -934,5 +934,41 @@
     "pe_at_entry": null,
     "added_date": "2026-12-02",
     "run_label": "C"
+  },
+  {
+    "symbol": "BMNR",
+    "short_strike": 15.0,
+    "long_strike": 15.5,
+    "expiration": "2026-12-18",
+    "short_bid": 0.4,
+    "short_ask": 0.45,
+    "long_bid": 0.17,
+    "long_ask": 0.35,
+    "net_credit": 0.05,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 13.27,
+    "pe_at_entry": null,
+    "added_date": "2026-12-03",
+    "run_label": "A"
+  },
+  {
+    "symbol": "BMNR",
+    "short_strike": 16.0,
+    "long_strike": 17.0,
+    "expiration": "2027-01-15",
+    "short_bid": 0.65,
+    "short_ask": 0.73,
+    "long_bid": 0.47,
+    "long_ask": 0.56,
+    "net_credit": 0.09,
+    "width": 1.0,
+    "collateral": 100.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 13.27,
+    "pe_at_entry": null,
+    "added_date": "2026-12-03",
+    "run_label": "A"
   }
 ]
