@@ -1024,5 +1024,23 @@
     "pe_at_entry": null,
     "added_date": "2026-12-03",
     "run_label": "B"
+  },
+  {
+    "symbol": "QBTS",
+    "short_strike": 12.5,
+    "long_strike": 13.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.4,
+    "short_ask": 0.48,
+    "long_bid": 0.29,
+    "long_ask": 0.37,
+    "net_credit": 0.03,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 10.52,
+    "pe_at_entry": null,
+    "added_date": "2026-12-03",
+    "run_label": "C"
   }
 ]
