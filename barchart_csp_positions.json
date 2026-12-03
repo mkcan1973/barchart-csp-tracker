@@ -35180,7 +35180,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-30",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 719.510009765625,
+    "settled_seller_pnl": 2290.0,
+    "settled_buyer_pnl": -2315.0,
+    "settled_at": "2026-12-02"
   },
   {
     "symbol": "MSTR",
@@ -35237,7 +35242,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-30",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 151.72000122070312,
+    "settled_seller_pnl": 425.0,
+    "settled_buyer_pnl": -430.0,
+    "settled_at": "2026-12-02"
   },
   {
     "symbol": "ANT",
@@ -35313,7 +35323,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-11-30",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 424.5899963378906,
+    "settled_seller_pnl": 925.0,
+    "settled_buyer_pnl": -945.0,
+    "settled_at": "2026-12-02"
   },
   {
     "symbol": "ABSI",
