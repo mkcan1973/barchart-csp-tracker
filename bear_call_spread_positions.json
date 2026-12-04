@@ -1240,5 +1240,23 @@
     "pe_at_entry": null,
     "added_date": "2026-12-04",
     "run_label": "B"
+  },
+  {
+    "symbol": "RIOT",
+    "short_strike": 21.5,
+    "long_strike": 22.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.51,
+    "short_ask": 0.64,
+    "long_bid": 0.44,
+    "long_ask": 0.46,
+    "net_credit": 0.05,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 19.01,
+    "pe_at_entry": null,
+    "added_date": "2026-12-04",
+    "run_label": "C"
   }
 ]
