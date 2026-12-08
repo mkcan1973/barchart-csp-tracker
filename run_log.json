@@ -737,5 +737,12 @@
     "time_utc": "2026-12-07T18:07:54.467353+00:00",
     "run_label": "C",
     "new_candidates": 8
+  },
+  {
+    "date": "2026-12-07",
+    "time_utc": "2026-12-08T01:07:45.699439+00:00",
+    "run_label": null,
+    "new_candidates": 0,
+    "note": "eod_update_only"
   }
 ]

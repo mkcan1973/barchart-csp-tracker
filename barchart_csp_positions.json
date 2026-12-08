@@ -39394,7 +39394,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-04",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 678.1199951171875,
+    "settled_seller_pnl": -1778.0,
+    "settled_buyer_pnl": 1753.0,
+    "settled_at": "2026-12-07"
   },
   {
     "symbol": "BE",
@@ -39983,7 +39988,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-04",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 678.1199951171875,
+    "settled_seller_pnl": -2953.0,
+    "settled_buyer_pnl": 2928.0,
+    "settled_at": "2026-12-07"
   },
   {
     "symbol": "BE",
