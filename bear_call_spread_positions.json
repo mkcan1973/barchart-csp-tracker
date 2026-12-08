@@ -1618,5 +1618,41 @@
     "pe_at_entry": null,
     "added_date": "2026-12-08",
     "run_label": "B"
+  },
+  {
+    "symbol": "NTSK",
+    "short_strike": 40.0,
+    "long_strike": 41.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.95,
+    "short_ask": 1.05,
+    "long_bid": 0.6,
+    "long_ask": 0.8,
+    "net_credit": 0.15,
+    "width": 1.0,
+    "collateral": 100.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 36.31,
+    "pe_at_entry": null,
+    "added_date": "2026-12-08",
+    "run_label": "C"
+  },
+  {
+    "symbol": "RGTI",
+    "short_strike": 12.5,
+    "long_strike": 13.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.3,
+    "short_ask": 0.36,
+    "long_bid": 0.21,
+    "long_ask": 0.25,
+    "net_credit": 0.05,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 10.98,
+    "pe_at_entry": null,
+    "added_date": "2026-12-08",
+    "run_label": "C"
   }
 ]
