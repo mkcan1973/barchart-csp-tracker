@@ -1654,5 +1654,23 @@
     "pe_at_entry": null,
     "added_date": "2026-12-08",
     "run_label": "C"
+  },
+  {
+    "symbol": "LUNR",
+    "short_strike": 11.5,
+    "long_strike": 12.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.23,
+    "short_ask": 0.31,
+    "long_bid": 0.15,
+    "long_ask": 0.18,
+    "net_credit": 0.05,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 10.39,
+    "pe_at_entry": null,
+    "added_date": "2026-12-09",
+    "run_label": "A"
   }
 ]
