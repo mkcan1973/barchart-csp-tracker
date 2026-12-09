@@ -781,5 +781,11 @@
     "time_utc": "2026-12-09T16:39:50.981463+00:00",
     "run_label": "B",
     "new_candidates": 12
+  },
+  {
+    "date": "2026-12-09",
+    "time_utc": "2026-12-09T18:08:14.534559+00:00",
+    "run_label": "C",
+    "new_candidates": 8
   }
 ]
