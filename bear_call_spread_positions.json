@@ -1798,5 +1798,23 @@
     "pe_at_entry": null,
     "added_date": "2026-12-09",
     "run_label": "C"
+  },
+  {
+    "symbol": "CRWV",
+    "short_strike": 51.0,
+    "long_strike": 52.0,
+    "expiration": "2026-12-18",
+    "short_bid": 1.55,
+    "short_ask": 1.81,
+    "long_bid": 1.3,
+    "long_ask": 1.45,
+    "net_credit": 0.1,
+    "width": 1.0,
+    "collateral": 100.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 45.58,
+    "pe_at_entry": null,
+    "added_date": "2026-12-10",
+    "run_label": "A"
   }
 ]
