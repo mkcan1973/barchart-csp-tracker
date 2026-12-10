@@ -40354,7 +40354,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-07",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 739.0800170898438,
+    "settled_seller_pnl": 2375.0,
+    "settled_buyer_pnl": -2500.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "RIOT",
@@ -40430,7 +40435,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-07",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 437.8500061035156,
+    "settled_seller_pnl": 1550.0,
+    "settled_buyer_pnl": -1605.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "DELL",
@@ -40468,7 +40478,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-07",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 132.82000732421875,
+    "settled_seller_pnl": 445.0,
+    "settled_buyer_pnl": -450.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "ARQQ",
@@ -40734,7 +40749,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-07",
     "expiry_type": "weekly",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 739.0800170898438,
+    "settled_seller_pnl": 2200.0,
+    "settled_buyer_pnl": -2255.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "CRCL",
@@ -41285,7 +41305,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-08",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 132.82000732421875,
+    "settled_seller_pnl": 256.0,
+    "settled_buyer_pnl": -260.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "QUBT",
@@ -41380,7 +41405,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-08",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 739.0800170898438,
+    "settled_seller_pnl": 1455.0,
+    "settled_buyer_pnl": -1475.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "ANNX",
@@ -41779,7 +41809,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-08",
     "expiry_type": "weekly",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 739.0800170898438,
+    "settled_seller_pnl": 1540.0,
+    "settled_buyer_pnl": -1550.0,
+    "settled_at": "2026-12-09"
   },
   {
     "symbol": "SMCI",
