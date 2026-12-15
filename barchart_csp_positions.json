@@ -44316,7 +44316,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-11",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 739.6500244140625,
+    "settled_seller_pnl": 1645.0,
+    "settled_buyer_pnl": -1750.0,
+    "settled_at": "2026-12-14"
   },
   {
     "symbol": "NBIS",
@@ -44411,7 +44416,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-11",
     "expiry_type": "weekly",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 739.6500244140625,
+    "settled_seller_pnl": -205.0,
+    "settled_buyer_pnl": 170.0,
+    "settled_at": "2026-12-14"
   },
   {
     "symbol": "FDMT",
