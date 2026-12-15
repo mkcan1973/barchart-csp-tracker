@@ -881,5 +881,11 @@
     "time_utc": "2026-12-15T16:37:55.308088+00:00",
     "run_label": "B",
     "new_candidates": 5
+  },
+  {
+    "date": "2026-12-15",
+    "time_utc": "2026-12-15T18:07:51.333520+00:00",
+    "run_label": "C",
+    "new_candidates": 4
   }
 ]

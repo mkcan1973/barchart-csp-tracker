@@ -2896,5 +2896,23 @@
     "pe_at_entry": null,
     "added_date": "2026-12-15",
     "run_label": "B"
+  },
+  {
+    "symbol": "AAOI",
+    "short_strike": 34.5,
+    "long_strike": 35.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.7,
+    "short_ask": 0.75,
+    "long_bid": 0.5,
+    "long_ask": 0.6,
+    "net_credit": 0.1,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 32.33,
+    "pe_at_entry": null,
+    "added_date": "2026-12-15",
+    "run_label": "C"
   }
 ]
