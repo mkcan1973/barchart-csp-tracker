@@ -3238,5 +3238,41 @@
     "pe_at_entry": null,
     "added_date": "2026-12-16",
     "run_label": "B"
+  },
+  {
+    "symbol": "CRWV",
+    "short_strike": 46.5,
+    "long_strike": 47.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.97,
+    "short_ask": 1.0,
+    "long_bid": 0.79,
+    "long_ask": 0.82,
+    "net_credit": 0.15,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 43.99,
+    "pe_at_entry": null,
+    "added_date": "2026-12-16",
+    "run_label": "C"
+  },
+  {
+    "symbol": "ASTS",
+    "short_strike": 23.5,
+    "long_strike": 24.0,
+    "expiration": "2026-12-18",
+    "short_bid": 0.4,
+    "short_ask": 0.46,
+    "long_bid": 0.27,
+    "long_ask": 0.3,
+    "net_credit": 0.1,
+    "width": 0.5,
+    "collateral": 50.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 22.17,
+    "pe_at_entry": null,
+    "added_date": "2026-12-16",
+    "run_label": "C"
   }
 ]
