@@ -3364,5 +3364,41 @@
     "pe_at_entry": null,
     "added_date": "2026-12-17",
     "run_label": "A"
+  },
+  {
+    "symbol": "HUT",
+    "short_strike": 64.0,
+    "long_strike": 65.0,
+    "expiration": "2026-12-18",
+    "short_bid": 1.01,
+    "short_ask": 1.13,
+    "long_bid": 0.57,
+    "long_ask": 0.81,
+    "net_credit": 0.2,
+    "width": 1.0,
+    "collateral": 100.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 62.06,
+    "pe_at_entry": null,
+    "added_date": "2026-12-17",
+    "run_label": "B"
+  },
+  {
+    "symbol": "WOLF",
+    "short_strike": 30.0,
+    "long_strike": 32.5,
+    "expiration": "2026-12-18",
+    "short_bid": 0.66,
+    "short_ask": 0.85,
+    "long_bid": 0.05,
+    "long_ask": 0.31,
+    "net_credit": 0.35,
+    "width": 2.5,
+    "collateral": 250.0,
+    "fill_pct_at_entry": 0,
+    "entry_stock_px": 29.45,
+    "pe_at_entry": null,
+    "added_date": "2026-12-17",
+    "run_label": "B"
   }
 ]
