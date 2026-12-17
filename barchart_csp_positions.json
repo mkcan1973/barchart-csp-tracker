@@ -44953,7 +44953,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-15",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 801.7899780273438,
+    "settled_seller_pnl": 1490.0,
+    "settled_buyer_pnl": -1530.0,
+    "settled_at": "2026-12-16"
   },
   {
     "symbol": "AMD",
@@ -44972,7 +44977,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-15",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 454.45001220703125,
+    "settled_seller_pnl": 625.0,
+    "settled_buyer_pnl": -720.0,
+    "settled_at": "2026-12-16"
   },
   {
     "symbol": "MU",
@@ -45067,7 +45077,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-15",
     "expiry_type": "weekly",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 801.7899780273438,
+    "settled_seller_pnl": 1240.0,
+    "settled_buyer_pnl": -1265.0,
+    "settled_at": "2026-12-16"
   },
   {
     "symbol": "BB",
@@ -45143,7 +45158,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-15",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 801.7899780273438,
+    "settled_seller_pnl": 1805.0,
+    "settled_buyer_pnl": -1830.0,
+    "settled_at": "2026-12-16"
   },
   {
     "symbol": "BYND",
