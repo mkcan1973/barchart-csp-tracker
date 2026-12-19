@@ -15,7 +15,11 @@
     "entry_stock_px": 13.18,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -33,7 +37,11 @@
     "entry_stock_px": 14.74,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -51,7 +59,11 @@
     "entry_stock_px": 16.34,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 2.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -69,7 +81,11 @@
     "entry_stock_px": 9.71,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -87,7 +103,11 @@
     "entry_stock_px": 12.02,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -105,7 +125,11 @@
     "entry_stock_px": 11.27,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -159,7 +183,11 @@
     "entry_stock_px": 12.4,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 2.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -177,7 +205,11 @@
     "entry_stock_px": 22.96,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -11.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -195,7 +227,11 @@
     "entry_stock_px": 12.43,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "D"
+    "run_label": "D",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -213,7 +249,11 @@
     "entry_stock_px": 25.81,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "D"
+    "run_label": "D",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 13.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -249,7 +289,11 @@
     "entry_stock_px": 9.75,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "D"
+    "run_label": "D",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -267,7 +311,11 @@
     "entry_stock_px": 14.53,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "D"
+    "run_label": "D",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -285,7 +333,11 @@
     "entry_stock_px": 11.9,
     "pe_at_entry": null,
     "added_date": "2026-11-25",
-    "run_label": "D"
+    "run_label": "D",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -321,7 +373,11 @@
     "entry_stock_px": 12.95,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -339,7 +395,11 @@
     "entry_stock_px": 25.21,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 13.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -375,7 +435,11 @@
     "entry_stock_px": 10.75,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -393,7 +457,11 @@
     "entry_stock_px": 17.5,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -411,7 +479,11 @@
     "entry_stock_px": 12.97,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -429,7 +501,11 @@
     "entry_stock_px": 13.94,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -447,7 +523,11 @@
     "entry_stock_px": 13.61,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -465,7 +545,11 @@
     "entry_stock_px": 12.99,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -483,7 +567,11 @@
     "entry_stock_px": 26.85,
     "pe_at_entry": null,
     "added_date": "2026-11-27",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 11.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -501,7 +589,11 @@
     "entry_stock_px": 11.56,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -519,7 +611,11 @@
     "entry_stock_px": 29.06,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 14.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -537,7 +633,11 @@
     "entry_stock_px": 15.02,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -591,7 +691,11 @@
     "entry_stock_px": 18.34,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -627,7 +731,11 @@
     "entry_stock_px": 14.79,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 10.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -663,7 +771,11 @@
     "entry_stock_px": 13.9,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -681,7 +793,11 @@
     "entry_stock_px": 29.62,
     "pe_at_entry": null,
     "added_date": "2026-11-30",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 70.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -699,7 +815,11 @@
     "entry_stock_px": 12.94,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 11.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -717,7 +837,11 @@
     "entry_stock_px": 16.26,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 19.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -735,7 +859,11 @@
     "entry_stock_px": 19.86,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 18.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -753,7 +881,11 @@
     "entry_stock_px": 15.4,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -789,7 +921,11 @@
     "entry_stock_px": 11.3,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -807,7 +943,11 @@
     "entry_stock_px": 27.76,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -95.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -825,7 +965,11 @@
     "entry_stock_px": 13.04,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 10.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -843,7 +987,11 @@
     "entry_stock_px": 15.73,
     "pe_at_entry": null,
     "added_date": "2026-12-01",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 20.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -879,7 +1027,11 @@
     "entry_stock_px": 20.3,
     "pe_at_entry": null,
     "added_date": "2026-12-02",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 12.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -915,7 +1067,11 @@
     "entry_stock_px": 11.19,
     "pe_at_entry": null,
     "added_date": "2026-12-02",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -933,7 +1089,11 @@
     "entry_stock_px": 27.43,
     "pe_at_entry": null,
     "added_date": "2026-12-02",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -95.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -951,7 +1111,11 @@
     "entry_stock_px": 13.27,
     "pe_at_entry": null,
     "added_date": "2026-12-03",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -987,7 +1151,11 @@
     "entry_stock_px": 16.51,
     "pe_at_entry": null,
     "added_date": "2026-12-03",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 13.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -1005,7 +1173,11 @@
     "entry_stock_px": 16.83,
     "pe_at_entry": null,
     "added_date": "2026-12-03",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 12.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -1023,7 +1195,11 @@
     "entry_stock_px": 11.78,
     "pe_at_entry": null,
     "added_date": "2026-12-03",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -1041,7 +1217,11 @@
     "entry_stock_px": 10.52,
     "pe_at_entry": null,
     "added_date": "2026-12-03",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -1059,7 +1239,11 @@
     "entry_stock_px": 14.4,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1077,7 +1261,11 @@
     "entry_stock_px": 12.39,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -1095,7 +1283,11 @@
     "entry_stock_px": 11.62,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -1113,7 +1305,11 @@
     "entry_stock_px": 11.27,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -1131,7 +1327,11 @@
     "entry_stock_px": 14.75,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1167,7 +1367,11 @@
     "entry_stock_px": 14.81,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -1185,7 +1389,11 @@
     "entry_stock_px": 28.73,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 9.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -1221,7 +1429,11 @@
     "entry_stock_px": 10.73,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "SLS",
@@ -1239,7 +1451,11 @@
     "entry_stock_px": 18.23,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.8100004196167,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -1257,7 +1473,11 @@
     "entry_stock_px": 19.01,
     "pe_at_entry": null,
     "added_date": "2026-12-04",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1275,7 +1495,11 @@
     "entry_stock_px": 12.12,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -1293,7 +1517,11 @@
     "entry_stock_px": 14.37,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 2.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -1311,7 +1539,11 @@
     "entry_stock_px": 20.62,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": 45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "GLXY",
@@ -1329,7 +1561,11 @@
     "entry_stock_px": 10.11,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": 2.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -1347,7 +1583,11 @@
     "entry_stock_px": 9.87,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": 1.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -1365,7 +1605,11 @@
     "entry_stock_px": 9.7,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -1383,7 +1627,11 @@
     "entry_stock_px": 10.75,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -43.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -1401,7 +1649,11 @@
     "entry_stock_px": 9.69,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -1419,7 +1671,11 @@
     "entry_stock_px": 20.6,
     "pe_at_entry": null,
     "added_date": "2026-12-07",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": 20.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1437,7 +1693,11 @@
     "entry_stock_px": 11.44,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -1455,7 +1715,11 @@
     "entry_stock_px": 14.57,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 6.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1491,7 +1755,11 @@
     "entry_stock_px": 17.01,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 1.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1509,7 +1777,11 @@
     "entry_stock_px": 11.15,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": -9.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -1527,7 +1799,11 @@
     "entry_stock_px": 16.85,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "OXM",
@@ -1545,7 +1821,11 @@
     "entry_stock_px": 21.92,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 24.030000686645508,
+    "settled_pnl": 70.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "GLXY",
@@ -1563,7 +1843,11 @@
     "entry_stock_px": 9.6,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CORZ",
@@ -1581,7 +1865,11 @@
     "entry_stock_px": 10.84,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.960000038146973,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -1599,7 +1887,11 @@
     "entry_stock_px": 9.62,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": -31.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -1617,7 +1909,11 @@
     "entry_stock_px": 9.6,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": 1.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -1635,7 +1931,11 @@
     "entry_stock_px": 36.31,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": 15.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -1653,7 +1953,11 @@
     "entry_stock_px": 10.98,
     "pe_at_entry": null,
     "added_date": "2026-12-08",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -1671,7 +1975,11 @@
     "entry_stock_px": 10.39,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -1689,7 +1997,11 @@
     "entry_stock_px": 14.02,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 9.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CORZ",
@@ -1707,7 +2019,11 @@
     "entry_stock_px": 11.59,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.960000038146973,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -1725,7 +2041,11 @@
     "entry_stock_px": 26.51,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -1743,7 +2063,11 @@
     "entry_stock_px": 17.21,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": 15.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -1761,7 +2085,11 @@
     "entry_stock_px": 34.51,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -85.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -1779,7 +2107,11 @@
     "entry_stock_px": 9.45,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -1797,7 +2129,11 @@
     "entry_stock_px": 26.06,
     "pe_at_entry": null,
     "added_date": "2026-12-09",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -1815,7 +2151,11 @@
     "entry_stock_px": 45.58,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -90.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -1833,7 +2173,11 @@
     "entry_stock_px": 13.53,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 9.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -1851,7 +2195,11 @@
     "entry_stock_px": 12.15,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 9.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -1869,7 +2217,11 @@
     "entry_stock_px": 45.22,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -87.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -1887,7 +2239,11 @@
     "entry_stock_px": 36.2,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -24.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -1905,7 +2261,11 @@
     "entry_stock_px": 25.21,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -44.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -1923,7 +2283,11 @@
     "entry_stock_px": 35.52,
     "pe_at_entry": null,
     "added_date": "2026-12-10",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -90.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -1941,7 +2305,11 @@
     "entry_stock_px": 11.15,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -1959,7 +2327,11 @@
     "entry_stock_px": 12.43,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": -8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -1977,7 +2349,11 @@
     "entry_stock_px": 9.32,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": -41.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -1995,7 +2371,11 @@
     "entry_stock_px": 13.12,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 7.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -2013,7 +2393,11 @@
     "entry_stock_px": 10.73,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": -20.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -2031,7 +2415,11 @@
     "entry_stock_px": 9.28,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": -43.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -2049,7 +2437,11 @@
     "entry_stock_px": 23.97,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -48.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -2067,7 +2459,11 @@
     "entry_stock_px": 10.82,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -2085,7 +2481,11 @@
     "entry_stock_px": 9.2,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": -33.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -2103,7 +2503,11 @@
     "entry_stock_px": 11.08,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": 8.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -2139,7 +2543,11 @@
     "entry_stock_px": 9.52,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": -33.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "PL",
@@ -2157,7 +2565,11 @@
     "entry_stock_px": 11.38,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.229999542236328,
+    "settled_pnl": -45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -2175,7 +2587,11 @@
     "entry_stock_px": 8.81,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -2193,7 +2609,11 @@
     "entry_stock_px": 41.78,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CORZ",
@@ -2211,7 +2631,11 @@
     "entry_stock_px": 10.91,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 11.960000038146973,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -2229,7 +2653,11 @@
     "entry_stock_px": 24.11,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -46.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -2247,7 +2675,11 @@
     "entry_stock_px": 8.72,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -2265,7 +2697,11 @@
     "entry_stock_px": 33.68,
     "pe_at_entry": null,
     "added_date": "2026-12-11",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -95.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -2283,7 +2719,11 @@
     "entry_stock_px": 8.82,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": -37.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -2301,7 +2741,11 @@
     "entry_stock_px": 11.53,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": -37.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -2319,7 +2763,11 @@
     "entry_stock_px": 10.52,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -2337,7 +2785,11 @@
     "entry_stock_px": 16.4,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -2355,7 +2807,11 @@
     "entry_stock_px": 8.52,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": -29.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -2373,7 +2829,11 @@
     "entry_stock_px": 11.89,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -2391,7 +2851,11 @@
     "entry_stock_px": 10.29,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -2409,7 +2873,11 @@
     "entry_stock_px": 8.85,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": -41.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -2445,7 +2913,11 @@
     "entry_stock_px": 8.97,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": -43.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -2463,7 +2935,11 @@
     "entry_stock_px": 23.32,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "PL",
@@ -2481,7 +2957,11 @@
     "entry_stock_px": 11.55,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.229999542236328,
+    "settled_pnl": -45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -2499,7 +2979,11 @@
     "entry_stock_px": 41.33,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -47.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "NTSK",
@@ -2517,7 +3001,11 @@
     "entry_stock_px": 32.98,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 39.290000915527344,
+    "settled_pnl": -95.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -2535,7 +3023,11 @@
     "entry_stock_px": 15.78,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": -38.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "QBTS",
@@ -2553,7 +3045,11 @@
     "entry_stock_px": 8.56,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.420000076293945,
+    "settled_pnl": -38.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RGTI",
@@ -2571,7 +3067,11 @@
     "entry_stock_px": 9.89,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 13.210000038146973,
+    "settled_pnl": -38.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -2589,7 +3089,11 @@
     "entry_stock_px": 8.35,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -2607,7 +3111,11 @@
     "entry_stock_px": 22.97,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "APLD",
@@ -2625,7 +3133,11 @@
     "entry_stock_px": 10.18,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 12.270000457763672,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -2643,7 +3155,11 @@
     "entry_stock_px": 40.07,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -2661,7 +3177,11 @@
     "entry_stock_px": 9.06,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": -41.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CORZ",
@@ -2679,7 +3199,11 @@
     "entry_stock_px": 10.31,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 11.960000038146973,
+    "settled_pnl": -41.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "GLXY",
@@ -2697,7 +3221,11 @@
     "entry_stock_px": 8.72,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -2733,7 +3261,11 @@
     "entry_stock_px": 14.11,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.8100004196167,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -2751,7 +3283,11 @@
     "entry_stock_px": 14.96,
     "pe_at_entry": null,
     "added_date": "2026-12-14",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": -225.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -2769,7 +3305,11 @@
     "entry_stock_px": 57.33,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": 29.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -2787,7 +3327,11 @@
     "entry_stock_px": 10.98,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": -37.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -2805,7 +3349,11 @@
     "entry_stock_px": 11.69,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -2841,7 +3389,11 @@
     "entry_stock_px": 40.31,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -44.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -2859,7 +3411,11 @@
     "entry_stock_px": 41.7,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -2877,7 +3433,11 @@
     "entry_stock_px": 9.16,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "SLS",
@@ -2895,7 +3455,11 @@
     "entry_stock_px": 11.75,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.8100004196167,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "AAOI",
@@ -2913,7 +3477,11 @@
     "entry_stock_px": 32.33,
     "pe_at_entry": null,
     "added_date": "2026-12-15",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 35.400001525878906,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -2931,7 +3499,11 @@
     "entry_stock_px": 53.37,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": -77.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -2949,7 +3521,11 @@
     "entry_stock_px": 10.51,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -2967,7 +3543,11 @@
     "entry_stock_px": 8.35,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": -46.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -2985,7 +3565,11 @@
     "entry_stock_px": 7.85,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": -48.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -3003,7 +3587,11 @@
     "entry_stock_px": 44.94,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -48.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -3021,7 +3609,11 @@
     "entry_stock_px": 22.74,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -49.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "IREN",
@@ -3039,7 +3631,11 @@
     "entry_stock_px": 11.45,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 14.180000305175781,
+    "settled_pnl": -35.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -3057,7 +3653,11 @@
     "entry_stock_px": 10.07,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 12.670000076293945,
+    "settled_pnl": -36.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -3075,7 +3675,11 @@
     "entry_stock_px": 51.87,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": -76.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -3093,7 +3697,11 @@
     "entry_stock_px": 11.78,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": -39.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "BMNR",
@@ -3129,7 +3737,11 @@
     "entry_stock_px": 15.81,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASST",
@@ -3147,7 +3759,11 @@
     "entry_stock_px": 7.72,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 9.399999618530273,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -3165,7 +3781,11 @@
     "entry_stock_px": 21.99,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -43.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "GLXY",
@@ -3183,7 +3803,11 @@
     "entry_stock_px": 8.65,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.880000114440918,
+    "settled_pnl": -43.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "PL",
@@ -3201,7 +3825,11 @@
     "entry_stock_px": 11.27,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 13.229999542236328,
+    "settled_pnl": -45.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "LUNR",
@@ -3219,7 +3847,11 @@
     "entry_stock_px": 8.19,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 10.819999694824219,
+    "settled_pnl": -46.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -3237,7 +3869,11 @@
     "entry_stock_px": 13.86,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": -235.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -3255,7 +3891,11 @@
     "entry_stock_px": 43.99,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -35.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -3273,7 +3913,11 @@
     "entry_stock_px": 22.17,
     "pe_at_entry": null,
     "added_date": "2026-12-16",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -40.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -3291,7 +3935,11 @@
     "entry_stock_px": 51.36,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -70.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -3309,7 +3957,11 @@
     "entry_stock_px": 58.23,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": 19.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ASTS",
@@ -3327,7 +3979,11 @@
     "entry_stock_px": 26.11,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 28.1200008392334,
+    "settled_pnl": -42.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WULF",
@@ -3345,7 +4001,11 @@
     "entry_stock_px": 10.7,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.239999771118164,
+    "settled_pnl": -18.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -3363,7 +4023,11 @@
     "entry_stock_px": 12.65,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": -27.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HUT",
@@ -3381,7 +4045,11 @@
     "entry_stock_px": 62.06,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 63.90999984741211,
+    "settled_pnl": 20.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WOLF",
@@ -3399,7 +4067,11 @@
     "entry_stock_px": 29.45,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "B"
+    "run_label": "B",
+    "settled": true,
+    "final_stock_px": 30.399999618530273,
+    "settled_pnl": -5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "RIOT",
@@ -3417,7 +4089,11 @@
     "entry_stock_px": 17.65,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 18.389999389648438,
+    "settled_pnl": -25.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "SLS",
@@ -3435,7 +4111,11 @@
     "entry_stock_px": 11.4,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.8100004196167,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "HIMS",
@@ -3453,7 +4133,11 @@
     "entry_stock_px": 12.96,
     "pe_at_entry": null,
     "added_date": "2026-12-17",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 13.3100004196167,
+    "settled_pnl": 4.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -3471,7 +4155,11 @@
     "entry_stock_px": 53.79,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -66.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -3489,7 +4177,11 @@
     "entry_stock_px": 56.84,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": -67.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "SLS",
@@ -3507,7 +4199,11 @@
     "entry_stock_px": 10.99,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 10.8100004196167,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "CRWV",
@@ -3525,7 +4221,11 @@
     "entry_stock_px": 54.82,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 55.5099983215332,
+    "settled_pnl": -29.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "GLXY",
@@ -3615,7 +4315,11 @@
     "entry_stock_px": 35.26,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 35.400001525878906,
+    "settled_pnl": 5.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "ARQQ",
@@ -3633,7 +4337,11 @@
     "entry_stock_px": 19.12,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 21.18000030517578,
+    "settled_pnl": -108.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "MSTR",
@@ -3651,7 +4359,11 @@
     "entry_stock_px": 58.06,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 59.150001525878906,
+    "settled_pnl": -11.0,
+    "settled_at": "2026-12-18"
   },
   {
     "symbol": "WOLF",
@@ -3669,6 +4381,10 @@
     "entry_stock_px": 31.04,
     "pe_at_entry": null,
     "added_date": "2026-12-18",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 30.399999618530273,
+    "settled_pnl": 3.0,
+    "settled_at": "2026-12-18"
   }
 ]
