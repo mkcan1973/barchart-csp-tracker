@@ -1046,5 +1046,12 @@
     "run_label": null,
     "new_candidates": null,
     "note": "scrape_failed"
+  },
+  {
+    "date": "2026-12-23",
+    "time_utc": "2026-12-24T01:07:56.469808+00:00",
+    "run_label": null,
+    "new_candidates": 0,
+    "note": "eod_update_only"
   }
 ]
