@@ -48360,7 +48360,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 65.9000015258789,
+    "settled_seller_pnl": 235.0,
+    "settled_buyer_pnl": -239.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "RIOT",
@@ -48379,7 +48384,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 17.6299991607666,
+    "settled_seller_pnl": 67.0,
+    "settled_buyer_pnl": -73.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "SNDK",
@@ -48398,7 +48408,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 87.45999908447266,
+    "settled_seller_pnl": 265.0,
+    "settled_buyer_pnl": -300.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "CRWV",
@@ -48417,7 +48432,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 57.04999923706055,
+    "settled_seller_pnl": 212.0,
+    "settled_buyer_pnl": -223.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "ANT",
@@ -48436,7 +48456,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 157.0500030517578,
+    "settled_seller_pnl": 640.0,
+    "settled_buyer_pnl": -650.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "SLS",
@@ -48474,7 +48499,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 11.760000228881836,
+    "settled_seller_pnl": 37.0,
+    "settled_buyer_pnl": -42.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "LRCX",
@@ -48493,7 +48523,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 179.0500030517578,
+    "settled_seller_pnl": -775.0,
+    "settled_buyer_pnl": 695.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "INTC",
@@ -48512,7 +48547,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 57.06999969482422,
+    "settled_seller_pnl": 124.0,
+    "settled_buyer_pnl": -131.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "AMD",
@@ -48531,7 +48571,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 481.1000061035156,
+    "settled_seller_pnl": 35.0,
+    "settled_buyer_pnl": -190.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "SMCI",
@@ -48550,7 +48595,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 27.68000030517578,
+    "settled_seller_pnl": 62.0,
+    "settled_buyer_pnl": -67.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "MU",
@@ -48593,7 +48643,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 6.09499979019165,
+    "settled_seller_pnl": 10.0,
+    "settled_buyer_pnl": -12.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "MRNA",
@@ -48612,7 +48667,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "A"
+    "run_label": "A",
+    "settled": true,
+    "final_stock_px": 250.86000061035156,
+    "settled_seller_pnl": 1050.0,
+    "settled_buyer_pnl": -1120.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "WOLF",
@@ -48897,7 +48957,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 1.190000057220459,
+    "settled_seller_pnl": 3.0,
+    "settled_buyer_pnl": -4.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "IREN",
@@ -48916,7 +48981,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 13.739999771118164,
+    "settled_seller_pnl": 61.0,
+    "settled_buyer_pnl": -64.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "WOLF",
@@ -48935,7 +49005,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 26.889999389648438,
+    "settled_seller_pnl": -281.0,
+    "settled_buyer_pnl": 248.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "MSTR",
@@ -48954,7 +49029,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 65.9000015258789,
+    "settled_seller_pnl": 274.0,
+    "settled_buyer_pnl": -276.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "NBIS",
@@ -48973,7 +49053,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 95.16999816894531,
+    "settled_seller_pnl": -553.0,
+    "settled_buyer_pnl": 493.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "CRWV",
@@ -48992,7 +49077,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 57.04999923706055,
+    "settled_seller_pnl": 209.0,
+    "settled_buyer_pnl": -217.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "SNDK",
@@ -49011,7 +49101,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 87.45999908447266,
+    "settled_seller_pnl": 241.0,
+    "settled_buyer_pnl": -271.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "ASTS",
@@ -49030,7 +49125,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 27.829999923706055,
+    "settled_seller_pnl": 97.0,
+    "settled_buyer_pnl": -105.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "GLXY",
@@ -49049,7 +49149,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.699999809265137,
+    "settled_seller_pnl": 27.0,
+    "settled_buyer_pnl": -48.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "POET",
@@ -49068,7 +49173,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 3.859999895095825,
+    "settled_seller_pnl": -6.0,
+    "settled_buyer_pnl": 5.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "MRNA",
@@ -49087,7 +49197,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 250.86000061035156,
+    "settled_seller_pnl": 1060.0,
+    "settled_buyer_pnl": -1120.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "RGTI",
@@ -49106,7 +49221,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.779999732971191,
+    "settled_seller_pnl": -125.0,
+    "settled_buyer_pnl": 120.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "RIOT",
@@ -49125,7 +49245,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 17.6299991607666,
+    "settled_seller_pnl": 39.0,
+    "settled_buyer_pnl": -41.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "SLS",
@@ -49144,7 +49269,12 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 10.279999732971191,
+    "settled_seller_pnl": -37.0,
+    "settled_buyer_pnl": 22.0,
+    "settled_at": "2026-12-24"
   },
   {
     "symbol": "OKLO",
@@ -49163,6 +49293,11 @@
     "pe_at_entry_is_approx": false,
     "added_date": "2026-12-18",
     "expiry_type": "weekly",
-    "run_label": "C"
+    "run_label": "C",
+    "settled": true,
+    "final_stock_px": 20.719999313354492,
+    "settled_seller_pnl": 29.0,
+    "settled_buyer_pnl": -49.0,
+    "settled_at": "2026-12-24"
   }
 ]
